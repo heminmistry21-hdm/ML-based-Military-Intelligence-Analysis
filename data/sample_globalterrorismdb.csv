@@ -1,0 +1,121 @@
+iyear,country_txt,region_txt,city,latitude,longitude,attacktype1_txt,weaptype1_txt,targtype1_txt,gname,success,suicide,nkill,nwound
+2015,India,South Asia,Synthetic City 1,20.9246,77.82,Hostage Taking,Unknown,Transportation,Unknown,0,1,5,10
+2015,India,South Asia,Synthetic City 1,20.0501,78.2957,Armed Assault,Firearms,Government (General),Fictional Group A,1,0,0,1
+2015,Kenya,Sub-Saharan Africa,Synthetic City 2,0.5475,38.3341,Armed Assault,Firearms,Business,Fictional Group B,1,0,0,0
+2015,Kenya,Sub-Saharan Africa,Synthetic City 2,0.9212,36.9187,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,1,0,1,3
+2015,Colombia,South America,Synthetic City 3,4.3826,-75.4285,Bombing/Explosion,Explosives,Government (General),Unknown,1,0,1,2
+2015,Colombia,South America,Synthetic City 3,3.8947,-74.2871,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group A,1,0,2,5
+2015,France,Western Europe,Synthetic City 4,45.0937,1.4872,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group B,1,0,2,4
+2015,France,Western Europe,Synthetic City 4,46.5897,2.3179,Hostage Taking,Unknown,Business,Fictional Group C,1,0,3,7
+2015,Indonesia,Southeast Asia,Synthetic City 5,-1.4609,114.1342,Hostage Taking,Unknown,Transportation,Unknown,1,0,3,6
+2015,Indonesia,Southeast Asia,Synthetic City 5,-0.0474,112.7356,Armed Assault,Firearms,Government (General),Fictional Group A,0,0,4,9
+2015,Türkiye,Middle East & North Africa,Synthetic City 6,39.694,35.7155,Armed Assault,Firearms,Business,Fictional Group B,0,0,4,8
+2015,Türkiye,Middle East & North Africa,Synthetic City 6,38.5766,34.4132,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,1,0,5,11
+2016,India,South Asia,Synthetic City 1,21.6873,78.5678,Armed Assault,Firearms,Business,Fictional Group A,1,0,0,0
+2016,India,South Asia,Synthetic City 1,19.6126,77.9921,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,1,0,1,3
+2016,Kenya,Sub-Saharan Africa,Synthetic City 2,0.814,38.1589,Bombing/Explosion,Explosives,Government (General),Fictional Group C,1,0,1,2
+2016,Kenya,Sub-Saharan Africa,Synthetic City 2,0.7171,38.4614,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,1,0,2,5
+2016,Colombia,South America,Synthetic City 3,4.6569,-73.1645,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group A,1,0,2,4
+2016,Colombia,South America,Synthetic City 3,4.2785,-74.1751,Hostage Taking,Unknown,Business,Fictional Group B,1,0,3,7
+2016,France,Western Europe,Synthetic City 4,47.0206,2.4944,Hostage Taking,Unknown,Transportation,Fictional Group C,1,0,3,6
+2016,France,Western Europe,Synthetic City 4,47.0981,2.3956,Armed Assault,Firearms,Government (General),Unknown,0,0,4,9
+2016,Indonesia,Southeast Asia,Synthetic City 5,-0.299,112.83,Armed Assault,Firearms,Business,Fictional Group A,0,0,4,8
+2016,Indonesia,Southeast Asia,Synthetic City 5,-1.443,113.4145,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,1,0,5,11
+2016,Türkiye,Middle East & North Africa,Synthetic City 6,37.9515,34.5987,Bombing/Explosion,Explosives,Government (General),Fictional Group C,1,0,5,10
+2016,Türkiye,Middle East & North Africa,Synthetic City 6,38.0024,34.7071,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,1,0,0,1
+2017,India,South Asia,Synthetic City 1,20.9156,78.6356,Bombing/Explosion,Explosives,Government (General),Fictional Group B,1,0,1,2
+2017,India,South Asia,Synthetic City 1,20.2784,78.2628,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group C,1,0,2,5
+2017,Kenya,Sub-Saharan Africa,Synthetic City 2,-0.5793,38.958,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Unknown,1,0,2,4
+2017,Kenya,Sub-Saharan Africa,Synthetic City 2,0.3353,38.1719,Hostage Taking,Unknown,Business,Fictional Group A,1,0,3,7
+2017,Colombia,South America,Synthetic City 3,3.7807,-73.7501,Hostage Taking,Unknown,Transportation,Fictional Group B,1,0,3,6
+2017,Colombia,South America,Synthetic City 3,3.7622,-74.5893,Armed Assault,Firearms,Government (General),Fictional Group C,0,0,4,9
+2017,France,Western Europe,Synthetic City 4,47.4049,2.546,Armed Assault,Firearms,Business,Unknown,0,0,4,8
+2017,France,Western Europe,Synthetic City 4,46.3667,2.6531,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group A,1,0,5,11
+2017,Indonesia,Southeast Asia,Synthetic City 5,0.0328,114.5824,Bombing/Explosion,Explosives,Government (General),Fictional Group B,1,0,5,10
+2017,Indonesia,Southeast Asia,Synthetic City 5,-1.4403,112.797,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group C,1,0,0,1
+2017,Türkiye,Middle East & North Africa,Synthetic City 6,38.5171,34.6826,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Unknown,1,0,0,0
+2017,Türkiye,Middle East & North Africa,Synthetic City 6,38.2664,36.303,Hostage Taking,Unknown,Business,Fictional Group A,1,0,1,3
+2018,India,South Asia,Synthetic City 1,21.4933,78.5152,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group C,1,0,2,4
+2018,India,South Asia,Synthetic City 1,20.9631,78.7095,Hostage Taking,Unknown,Business,Unknown,1,0,3,7
+2018,Kenya,Sub-Saharan Africa,Synthetic City 2,0.9749,37.8112,Hostage Taking,Unknown,Transportation,Fictional Group A,1,0,3,6
+2018,Kenya,Sub-Saharan Africa,Synthetic City 2,-0.5843,37.3019,Armed Assault,Firearms,Government (General),Fictional Group B,0,0,4,9
+2018,Colombia,South America,Synthetic City 3,4.7173,-74.8694,Armed Assault,Firearms,Business,Fictional Group C,0,0,4,8
+2018,Colombia,South America,Synthetic City 3,4.773,-73.3452,Bombing/Explosion,Explosives,Private Citizens & Property,Unknown,1,0,5,11
+2018,France,Western Europe,Synthetic City 4,45.9886,1.5364,Bombing/Explosion,Explosives,Government (General),Fictional Group A,1,0,5,10
+2018,France,Western Europe,Synthetic City 4,47.4241,2.2329,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group B,1,0,0,1
+2018,Indonesia,Southeast Asia,Synthetic City 5,-1.7718,112.8331,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group C,1,0,0,0
+2018,Indonesia,Southeast Asia,Synthetic City 5,-1.7268,114.2259,Hostage Taking,Unknown,Business,Unknown,1,0,1,3
+2018,Türkiye,Middle East & North Africa,Synthetic City 6,39.661,35.0532,Hostage Taking,Unknown,Transportation,Fictional Group A,1,0,1,2
+2018,Türkiye,Middle East & North Africa,Synthetic City 6,37.9125,34.9559,Armed Assault,Firearms,Government (General),Fictional Group B,1,0,2,5
+2019,India,South Asia,Synthetic City 1,21.7807,79.0299,Hostage Taking,Unknown,Transportation,Unknown,1,0,3,6
+2019,India,South Asia,Synthetic City 1,21.7206,79.8259,Armed Assault,Firearms,Government (General),Fictional Group A,0,0,4,9
+2019,Kenya,Sub-Saharan Africa,Synthetic City 2,-1.1924,38.4397,Armed Assault,Firearms,Business,Fictional Group B,0,0,4,8
+2019,Kenya,Sub-Saharan Africa,Synthetic City 2,0.4161,37.9987,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,1,0,5,11
+2019,Colombia,South America,Synthetic City 3,4.0104,-73.9617,Bombing/Explosion,Explosives,Government (General),Unknown,1,0,5,10
+2019,Colombia,South America,Synthetic City 3,3.6377,-74.4566,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group A,1,0,0,1
+2019,France,Western Europe,Synthetic City 4,46.1189,3.2992,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group B,1,0,0,0
+2019,France,Western Europe,Synthetic City 4,47.132,1.6421,Hostage Taking,Unknown,Business,Fictional Group C,1,0,1,3
+2019,Indonesia,Southeast Asia,Synthetic City 5,-0.7886,113.1488,Hostage Taking,Unknown,Transportation,Unknown,1,0,1,2
+2019,Indonesia,Southeast Asia,Synthetic City 5,0.2003,114.8092,Armed Assault,Firearms,Government (General),Fictional Group A,1,0,2,5
+2019,Türkiye,Middle East & North Africa,Synthetic City 6,38.4763,35.5735,Armed Assault,Firearms,Business,Fictional Group B,1,0,2,4
+2019,Türkiye,Middle East & North Africa,Synthetic City 6,39.2215,34.4068,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,0,0,3,7
+2020,India,South Asia,Synthetic City 1,21.22,79.0545,Armed Assault,Firearms,Business,Fictional Group A,0,0,4,8
+2020,India,South Asia,Synthetic City 1,21.2587,79.0328,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,1,0,5,11
+2020,Kenya,Sub-Saharan Africa,Synthetic City 2,-1.2186,37.488,Bombing/Explosion,Explosives,Government (General),Fictional Group C,1,0,5,10
+2020,Kenya,Sub-Saharan Africa,Synthetic City 2,-1.1733,38.9398,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,1,0,0,1
+2020,Colombia,South America,Synthetic City 3,5.4789,-73.504,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group A,1,0,0,0
+2020,Colombia,South America,Synthetic City 3,4.108,-75.361,Hostage Taking,Unknown,Business,Fictional Group B,1,0,1,3
+2020,France,Western Europe,Synthetic City 4,47.1372,3.2827,Hostage Taking,Unknown,Transportation,Fictional Group C,1,0,1,2
+2020,France,Western Europe,Synthetic City 4,45.2356,2.1764,Armed Assault,Firearms,Government (General),Unknown,1,0,2,5
+2020,Indonesia,Southeast Asia,Synthetic City 5,-1.8239,114.5454,Armed Assault,Firearms,Business,Fictional Group A,1,0,2,4
+2020,Indonesia,Southeast Asia,Synthetic City 5,-0.152,113.0281,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,0,0,3,7
+2020,Türkiye,Middle East & North Africa,Synthetic City 6,38.9007,35.3595,Bombing/Explosion,Explosives,Government (General),Fictional Group C,0,0,3,6
+2020,Türkiye,Middle East & North Africa,Synthetic City 6,38.3961,36.1338,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,1,0,4,9
+2021,India,South Asia,Synthetic City 1,20.4055,78.2683,Bombing/Explosion,Explosives,Government (General),Fictional Group B,1,0,5,10
+2021,India,South Asia,Synthetic City 1,20.6843,79.5118,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group C,1,0,0,1
+2021,Kenya,Sub-Saharan Africa,Synthetic City 2,-0.7372,37.4581,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Unknown,1,0,0,0
+2021,Kenya,Sub-Saharan Africa,Synthetic City 2,1.1684,38.2697,Hostage Taking,Unknown,Business,Fictional Group A,1,0,1,3
+2021,Colombia,South America,Synthetic City 3,4.4214,-74.2578,Hostage Taking,Unknown,Transportation,Fictional Group B,1,0,1,2
+2021,Colombia,South America,Synthetic City 3,3.6604,-74.9607,Armed Assault,Firearms,Government (General),Fictional Group C,1,0,2,5
+2021,France,Western Europe,Synthetic City 4,45.8414,2.4219,Armed Assault,Firearms,Business,Unknown,1,0,2,4
+2021,France,Western Europe,Synthetic City 4,45.5823,1.5385,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group A,0,0,3,7
+2021,Indonesia,Southeast Asia,Synthetic City 5,-1.8196,114.2346,Bombing/Explosion,Explosives,Government (General),Fictional Group B,0,0,3,6
+2021,Indonesia,Southeast Asia,Synthetic City 5,-1.4405,114.893,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group C,1,0,4,9
+2021,Türkiye,Middle East & North Africa,Synthetic City 6,39.8231,34.2101,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Unknown,1,0,4,8
+2021,Türkiye,Middle East & North Africa,Synthetic City 6,38.3312,35.6455,Hostage Taking,Unknown,Business,Fictional Group A,1,0,5,11
+2022,India,South Asia,Synthetic City 1,19.9042,78.0775,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group C,1,0,0,0
+2022,India,South Asia,Synthetic City 1,21.6352,79.1305,Hostage Taking,Unknown,Business,Unknown,1,0,1,3
+2022,Kenya,Sub-Saharan Africa,Synthetic City 2,-0.0856,38.5931,Hostage Taking,Unknown,Transportation,Fictional Group A,1,0,1,2
+2022,Kenya,Sub-Saharan Africa,Synthetic City 2,0.718,37.167,Armed Assault,Firearms,Government (General),Fictional Group B,1,0,2,5
+2022,Colombia,South America,Synthetic City 3,3.6026,-74.4655,Armed Assault,Firearms,Business,Fictional Group C,1,0,2,4
+2022,Colombia,South America,Synthetic City 3,4.3866,-74.3791,Bombing/Explosion,Explosives,Private Citizens & Property,Unknown,0,0,3,7
+2022,France,Western Europe,Synthetic City 4,46.7798,2.6261,Bombing/Explosion,Explosives,Government (General),Fictional Group A,0,0,3,6
+2022,France,Western Europe,Synthetic City 4,47.392,1.2462,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group B,1,0,4,9
+2022,Indonesia,Southeast Asia,Synthetic City 5,-1.0237,113.5343,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group C,1,0,4,8
+2022,Indonesia,Southeast Asia,Synthetic City 5,0.078,113.3168,Hostage Taking,Unknown,Business,Unknown,1,0,5,11
+2022,Türkiye,Middle East & North Africa,Synthetic City 6,38.2165,35.1167,Hostage Taking,Unknown,Transportation,Fictional Group A,1,0,5,10
+2022,Türkiye,Middle East & North Africa,Synthetic City 6,38.7725,34.7085,Armed Assault,Firearms,Government (General),Fictional Group B,1,1,0,1
+2023,India,South Asia,Synthetic City 1,19.9895,79.9758,Hostage Taking,Unknown,Transportation,Unknown,1,0,1,2
+2023,India,South Asia,Synthetic City 1,20.4535,79.8272,Armed Assault,Firearms,Government (General),Fictional Group A,1,0,2,5
+2023,Kenya,Sub-Saharan Africa,Synthetic City 2,0.1008,36.8314,Armed Assault,Firearms,Business,Fictional Group B,1,0,2,4
+2023,Kenya,Sub-Saharan Africa,Synthetic City 2,1.1783,38.7165,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,0,0,3,7
+2023,Colombia,South America,Synthetic City 3,5.6956,-73.2767,Bombing/Explosion,Explosives,Government (General),Unknown,0,0,3,6
+2023,Colombia,South America,Synthetic City 3,5.4069,-75.1009,Facility/Infrastructure Attack,Incendiary,Transportation,Fictional Group A,1,0,4,9
+2023,France,Western Europe,Synthetic City 4,46.1955,1.523,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group B,1,0,4,8
+2023,France,Western Europe,Synthetic City 4,45.9925,1.1507,Hostage Taking,Unknown,Business,Fictional Group C,1,0,5,11
+2023,Indonesia,Southeast Asia,Synthetic City 5,-1.0805,115.0847,Hostage Taking,Unknown,Transportation,Unknown,1,0,5,10
+2023,Indonesia,Southeast Asia,Synthetic City 5,-1.3535,114.6018,Armed Assault,Firearms,Government (General),Fictional Group A,1,1,0,1
+2023,Türkiye,Middle East & North Africa,Synthetic City 6,38.852,35.0552,Armed Assault,Firearms,Business,Fictional Group B,1,1,0,0
+2023,Türkiye,Middle East & North Africa,Synthetic City 6,40.0576,36.429,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group C,1,0,1,3
+2024,India,South Asia,Synthetic City 1,20.7238,79.4842,Armed Assault,Firearms,Business,Fictional Group A,1,0,2,4
+2024,India,South Asia,Synthetic City 1,19.7615,78.4721,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,0,0,3,7
+2024,Kenya,Sub-Saharan Africa,Synthetic City 2,1.1049,38.1,Bombing/Explosion,Explosives,Government (General),Fictional Group C,0,0,3,6
+2024,Kenya,Sub-Saharan Africa,Synthetic City 2,0.0813,38.5051,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,1,0,4,9
+2024,Colombia,South America,Synthetic City 3,3.5072,-74.098,Facility/Infrastructure Attack,Incendiary,Private Citizens & Property,Fictional Group A,1,0,4,8
+2024,Colombia,South America,Synthetic City 3,4.5768,-73.4535,Hostage Taking,Unknown,Business,Fictional Group B,1,0,5,11
+2024,France,Western Europe,Synthetic City 4,45.4078,3.3159,Hostage Taking,Unknown,Transportation,Fictional Group C,1,0,5,10
+2024,France,Western Europe,Synthetic City 4,45.2223,1.456,Armed Assault,Firearms,Government (General),Unknown,1,1,0,1
+2024,Indonesia,Southeast Asia,Synthetic City 5,-0.5619,114.3405,Armed Assault,Firearms,Business,Fictional Group A,1,1,0,0
+2024,Indonesia,Southeast Asia,Synthetic City 5,-1.4255,113.0077,Bombing/Explosion,Explosives,Private Citizens & Property,Fictional Group B,1,0,1,3
+2024,Türkiye,Middle East & North Africa,Synthetic City 6,39.8967,34.6309,Bombing/Explosion,Explosives,Government (General),Fictional Group C,1,0,1,2
+2024,Türkiye,Middle East & North Africa,Synthetic City 6,39.1868,35.5265,Facility/Infrastructure Attack,Incendiary,Transportation,Unknown,0,0,2,5
